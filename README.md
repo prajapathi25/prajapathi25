@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Satyanarayana Prajapathi</h1>
-<h3 align="center">A passionate Data Analyst and Frontend developer from India</h3>
+<h3 align="center">A passionate Data Analyst and Software Engineering from India</h3>
 
 ---
 
